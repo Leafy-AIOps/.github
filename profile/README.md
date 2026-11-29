@@ -1,6 +1,6 @@
 
 <div align="center">
-  <img src="https://github.com/KU-GraduationProject.png" width="150" alt="Leafy AIOps Logo"/>
+  <img src="./logo.png" width="150" alt="Leafy AIOps Logo"/>
 
   <h1>Leafy AIOps</h1>
 
