@@ -26,7 +26,7 @@ before an agent executes it — then checks that the service actually recovered.
   <img src="./assets/pipeline.svg" width="100%" alt="Observe → Detect → Analyze → Decide → Approve → Act & Verify"/>
 </p>
 
-| | |
+| Capability | What it does |
 |---|---|
 | 🔭 **Unified observability** | Docker logs → Fluentd → Loki, Zeek network events with service identity, Prometheus metrics from cAdvisor · node · Nginx · PostgreSQL exporters |
 | 🚨 **Rule-based detection** | Prometheus and Loki rule packs for failure and security scenarios, grouped per site/service in Alertmanager |
